@@ -12,15 +12,48 @@
 
 ## 👨‍💻 About Me
 
-```python
-class DavidKurniawan:
-    role      = "AI Engineer — LLM systems, multi-agent workflows, applied ML"
-    degree    = "BEng Artificial Intelligence @ Xiamen University Malaysia"
-    focus     = ["LLM fine-tuning & RAG", "Multi-agent orchestration (LangGraph)",
-                 "Semantic vector search", "Time-series forecasting", "Production AI API backends"]
-    shipped   = ["IndoLegal-LLM", "KerjaCerdas", "Orion", "Gold Price Forecast"]
-    currently = "Building evidence-grounded multi-agent assistants"
-```
+<table>
+<tr>
+<td width="58%" valign="top">
+
+### 👋 Hi, I'm David
+
+I'm an AI engineer studying Artificial Intelligence at Xiamen University Malaysia. I build AI systems meant to work beyond the notebook: fine-tuned models grounded in retrieval, multi-agent workflows with traceable decisions, and evaluations honest enough to say when a model doesn't help.
+
+**What I work on**
+
+- 🧠 **LLM fine-tuning & RAG**: QLoRA, hybrid retrieval, cited answers
+- 🤖 **Multi-agent orchestration**: LangGraph workflows with clear decision paths
+- 🔎 **Semantic search**: embeddings on pgvector and FAISS
+- 📈 **Time-series ML**: leakage-safe forecasting and significance testing
+- ⚙️ **AI backends**: FastAPI services, Docker, tested pipelines
+
+</td>
+<td width="42%" valign="top">
+
+### ⚡ Quick Facts
+
+🎓 **BEng Artificial Intelligence**<br/>
+Xiamen University Malaysia
+
+🔭 **Currently building**<br/>
+Evidence-grounded multi-agent assistants
+
+🚀 **Shipped**<br/>
+IndoLegal-LLM · KerjaCerdas · Orion · Gold Price Forecast
+
+🤗 **Models & datasets**<br/>
+[huggingface.co/HuangYiYang](https://huggingface.co/HuangYiYang)
+
+💻 **Runs on**<br/>
+A 6 GB RTX 4050 laptop, so I optimise for efficiency
+
+📫 **Reach me**<br/>
+[davidk.academic@gmail.com](mailto:davidk.academic@gmail.com)
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -59,9 +92,9 @@ class DavidKurniawan:
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=LouSens&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LouSens&theme=tokyonight" alt="Contribution activity" width="100%" />
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=LouSens&bg_color=0d1117&color=4FC3F7&line=0e76a8&point=4FC3F7&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<img src="https://streak-stats.demolab.com?user=LouSens&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="170" /> <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LouSens&theme=tokyonight" alt="GitHub Stats" height="170" />
 
 </div>
 
