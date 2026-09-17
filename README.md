@@ -45,9 +45,6 @@ IndoLegal-LLM · KerjaCerdas · Orion · Gold Price Forecast
 🤗 **Models & datasets**<br/>
 [huggingface.co/HuangYiYang](https://huggingface.co/HuangYiYang)
 
-💻 **Runs on**<br/>
-A 6 GB RTX 4050 laptop, so I optimise for efficiency
-
 📫 **Reach me**<br/>
 [davidk.academic@gmail.com](mailto:davidk.academic@gmail.com)
 
