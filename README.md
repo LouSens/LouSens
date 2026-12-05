@@ -1,10 +1,10 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1a1a2e,100:16213e&height=150&section=header&text=David%20Kurniawan&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=Backend%20·%20AI%20Agents%20·%20Machine%20Learning%20·%20Full-Stack&descAlignY=64&descSize=15&animation=fadeIn" width="100%"/>
 
-  <a href="https://david-kurniawan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/davidkurniawan13/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://huggingface.co/HuangYiYang"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" /></a>
-  <a href="mailto:davidk.academic@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://david-kurniawan.vercel.app/"><img src="https://go-skill-icons.vercel.app/api/icons?i=vercel" alt="Portfolio" title="Portfolio" width="40" /></a>
+  <a href="https://www.linkedin.com/in/davidkurniawan13/"><img src="https://go-skill-icons.vercel.app/api/icons?i=linkedin" alt="LinkedIn" title="LinkedIn" width="40" /></a>
+  <a href="https://huggingface.co/HuangYiYang"><img src="https://go-skill-icons.vercel.app/api/icons?i=huggingface" alt="Hugging Face" title="Hugging Face" width="40" /></a>
+  <a href="mailto:davidk.academic@gmail.com"><img src="https://go-skill-icons.vercel.app/api/icons?i=gmail" alt="Email" title="Email" width="40" /></a>
 </div>
 
 ---
