@@ -1,6 +1,5 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1a1a2e,100:16213e&height=150&section=header&text=David%20Kurniawan&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=Backend%20·%20AI%20Agents%20·%20Machine%20Learning%20·%20Full-Stack&descAlignY=64&descSize=15&animation=fadeIn" width="100%"/>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1200&color=4FC3F7&center=true&vCenter=true&width=760&height=35&lines=I+build+the+backend+and+AI+side+of+products+%F0%9F%9B%A0%EF%B8%8F;Finalist+%C2%B7+PIDI+Digdaya+Hackathon+2026+%C2%B7+top+80+of+2%2C000%2B+%F0%9F%8F%86;Finalist+%C2%B7+SDC+XMUM+Hackathon+2026+%C2%B7+top+15+of+245+%F0%9F%9A%80;LangGraph+agents+%C2%B7+hybrid+RAG+%C2%B7+pgvector+search+%F0%9F%A4%96;BEng+AI+%40+Xiamen+University+Malaysia+%C2%B7+GPA+3.84+%F0%9F%8E%93" alt="Typing SVG"/>
 
   <a href="https://david-kurniawan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/davidkurniawan13/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
