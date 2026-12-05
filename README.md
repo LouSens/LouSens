@@ -55,8 +55,8 @@ Internships and remote part-time roles
 
 | Project | What it does | Result | Stack |
 |---|---|---|---|
-| **[KerjaCerdas](https://github.com/LouSens/KerjaCerdas)** · [live](https://kerjacerdas.tech) | AI career platform: ranks candidates on skills they can prove (163 skills, each with a short quiz), shows what is missing for a target job, and points to courses that close the gap | 🏆 Finalist, top 80 of 2,000+ teams · PIDI Digdaya Hackathon 2026 | `FastAPI` `pgvector` `LangGraph` `Gemini` `React` `Docker` |
-| **[Adept](https://adept-my.replit.app)** | Career and reskilling guide: reads a CV, scores 48 roles with a score you can inspect, and builds a learning plan from 104 verified courses. Team lead | 🏆 Finalist, top 15 of 245 teams · SDC XMUM Hackathon 2026 | `Next.js` `FastAPI` `pgvector` `Sentence Transformers` `RunPod` |
+| **[KerjaCerdas](https://github.com/LouSens/KerjaCerdas)** | AI career platform: ranks candidates on skills they can prove (163 skills, each with a short quiz), shows what is missing for a target job, and points to courses that close the gap | 🏆 Finalist, top 80 of 2,000+ teams · PIDI Digdaya Hackathon 2026 | `FastAPI` `pgvector` `LangGraph` `Gemini` `React` `Docker` |
+| **[Adept](https://github.com/LouSens/adept)** | Career and reskilling guide: reads a CV, scores 48 roles with a score you can inspect, and builds a learning plan from 104 verified courses. Team lead | 🏆 Finalist, top 15 of 245 teams · SDC XMUM Hackathon 2026 | `Next.js` `FastAPI` `pgvector` `Sentence Transformers` `RunPod` |
 | **[IndoLegal-LLM](https://github.com/LouSens/IndoLegal-LLM)** | Indonesian labour law Q&A: QLoRA fine-tuned Llama-3-8B with hybrid search (BM25 + FAISS + reranker); every answer cites the exact article · [model on 🤗](https://huggingface.co/HuangYiYang/Llama-3-8B-Indonesian-Legal) | 0.92+ retrieval precision after reranking | `Unsloth` `LangChain` `FAISS` `W&B` |
 
 ---
