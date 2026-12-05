@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1a1a2e,100:16213e&height=150&section=header&text=David%20Kurniawan&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=Backend%20·%20AI%20Agents%20·%20Machine%20Learning%20·%20Full-Stack&descAlignY=64&descSize=15&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1a1a2e,100:16213e&height=150&section=header&text=David%20Kurniawan&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=Backend%20%20%7C%20%20AI%20Agents%20%20%7C%20%20Machine%20Learning%20%20%7C%20%20Full-Stack&descAlignY=64&descSize=15&animation=fadeIn" width="100%"/>
 
   <a href="https://david-kurniawan.vercel.app/"><img src="https://go-skill-icons.vercel.app/api/icons?i=vercel" alt="Portfolio" title="Portfolio" width="40" /></a>
   <a href="https://www.linkedin.com/in/davidkurniawan13/"><img src="https://go-skill-icons.vercel.app/api/icons?i=linkedin" alt="LinkedIn" title="LinkedIn" width="40" /></a>
@@ -21,9 +21,9 @@ I study AI at Xiamen University Malaysia. I build the backend and AI side of pro
 
 **What I work on**
 
-- ⚙️ **Backend and APIs**: FastAPI services with typed contracts, PostgreSQL and pgvector, CI that runs real integration tests
-- 🤖 **AI agents and search**: LangGraph workflows, hybrid search with a reranker, LLM calls that stay cheap and checkable
-- 📈 **Machine learning**: features I can explain, forecasting and recommendation tested fairly, reinforcement learning agents
+- ⚙️ **Backend and APIs**: FastAPI, Pydantic, PostgreSQL, pgvector, Docker, GitHub Actions CI with integration tests
+- 🤖 **AI agents and retrieval**: LangGraph multi-agent workflows, hybrid RAG (BM25 + FAISS + cross-encoder reranking), Gemini and Hugging Face models
+- 📈 **Machine learning**: QLoRA fine-tuning, time-series forecasting, recommender systems, reinforcement learning (PPO)
 
 </td>
 <td width="42%" valign="top">
@@ -31,13 +31,13 @@ I study AI at Xiamen University Malaysia. I build the backend and AI side of pro
 ### ⚡ Quick Facts
 
 🎓 **BEng (Hons) Artificial Intelligence**<br/>
-Xiamen University Malaysia · GPA 3.84 / 4.00
+Xiamen University Malaysia, GPA 3.84 / 4.00
 
 🏅 **Dean's List**<br/>
-Three semesters in a row · top 16% of cohort
+Three semesters in a row, top 16% of cohort
 
 🏆 **Hackathons**<br/>
-2 finalist places · Silver Award
+2 finalist places, 1 Silver Award
 
 🔭 **Looking for**<br/>
 Internships and remote part-time roles
@@ -55,9 +55,9 @@ Internships and remote part-time roles
 
 | Project | What it does | Result | Stack |
 |---|---|---|---|
-| **[KerjaCerdas](https://github.com/LouSens/KerjaCerdas)** | AI career platform: ranks candidates on skills they can prove (163 skills, each with a short quiz), shows what is missing for a target job, and points to courses that close the gap | 🏆 Finalist, top 80 of 2,000+ teams · PIDI Digdaya Hackathon 2026 | `FastAPI` `pgvector` `LangGraph` `Gemini` `React` `Docker` |
-| **[Adept](https://github.com/LouSens/adept)** | Career and reskilling guide: reads a CV, scores 48 roles with a score you can inspect, and builds a learning plan from 104 verified courses. Team lead | 🏆 Finalist, top 15 of 245 teams · SDC XMUM Hackathon 2026 | `Next.js` `FastAPI` `pgvector` `Sentence Transformers` `RunPod` |
-| **[IndoLegal-LLM](https://github.com/LouSens/IndoLegal-LLM)** | Indonesian labour law Q&A: QLoRA fine-tuned Llama-3-8B with hybrid search (BM25 + FAISS + reranker); every answer cites the exact article · [model on 🤗](https://huggingface.co/HuangYiYang/Llama-3-8B-Indonesian-Legal) | 0.92+ retrieval precision after reranking | `Unsloth` `LangChain` `FAISS` `W&B` |
+| **[KerjaCerdas](https://github.com/LouSens/KerjaCerdas)** | AI career platform: ranks candidates on skills they can prove (163 skills, each with a short quiz), shows what is missing for a target job, and points to courses that close the gap | 🏆 Finalist, top 80 of 2,000+ teams, PIDI Digdaya Hackathon 2026 | `FastAPI` `pgvector` `LangGraph` `Gemini` `React` `Docker` |
+| **[Adept](https://github.com/LouSens/adept)** | Career and reskilling guide: reads a CV, scores 48 roles with a score you can inspect, and builds a learning plan from 104 verified courses. Team lead | 🏆 Finalist, top 15 of 245 teams, SDC XMUM Hackathon 2026 | `Next.js` `FastAPI` `pgvector` `Sentence Transformers` `RunPod` |
+| **[IndoLegal-LLM](https://github.com/LouSens/IndoLegal-LLM)** | Indonesian labour law Q&A: QLoRA fine-tuned Llama-3-8B with hybrid search (BM25 + FAISS + reranker); every answer cites the exact article. [Model on 🤗](https://huggingface.co/HuangYiYang/Llama-3-8B-Indonesian-Legal) | 0.92+ retrieval precision after reranking | `Unsloth` `LangChain` `FAISS` `W&B` |
 
 ---
 
@@ -65,9 +65,9 @@ Internships and remote part-time roles
 
 | | Award | Result |
 |---|---|---|
-| 2026 | SDC XMUM Hackathon · Adept | Finalist, top 15 of 245 teams |
-| 2026 | PIDI Digdaya x Hackathon · KerjaCerdas | Finalist, Tier 3 Award, top 80 of 2,000+ |
-| 2026 | SEA-CICSIC · Omni-QC | Silver Award |
+| 2026 | SDC XMUM Hackathon (Adept) | Finalist, top 15 of 245 teams |
+| 2026 | PIDI Digdaya x Hackathon (KerjaCerdas) | Finalist, Tier 3 Award, top 80 of 2,000+ |
+| 2026 | SEA-CICSIC (Omni-QC) | Silver Award |
 | 2025 | DPickleball AI Tournament | 3rd place, AI category |
 
 ---
